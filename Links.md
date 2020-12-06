@@ -1,8 +1,9 @@
 ### Training
-* www.diontraining.com
-* www.learningtree.com
-* www.qa.com
-* www.udemy.com
-* www.itgovernance.co.uk
-* aws.amazon.com/training
-### 
+* https://www.diontraining.com
+* https://www.learningtree.com
+* https://www.qa.com
+* https://www.udemy.com
+* https://www.itgovernance.co.uk
+* https://aws.amazon.com/training
+### Other
+* https://www.scrum.org
