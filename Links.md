@@ -2,7 +2,7 @@
 ### Power Platform
 ### Dynamics 365
 ### Certification & Training
-https://www.microsoft.com/en-* gb/events/training-days/
+* https://www.microsoft.com/en-gb/events/training-days/
 
 ## Training
 * https://www.diontraining.com
