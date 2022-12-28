@@ -2,14 +2,15 @@
 ### Power Platform
 ### Dynamics 365
 ### Certification & Training
-https://www.microsoft.com/en-gb/events/training-days/
+https://www.microsoft.com/en-* gb/events/training-days/
 
-### Training
+## Training
 * https://www.diontraining.com
 * https://www.learningtree.com
 * https://www.qa.com
 * https://www.udemy.com
 * https://www.itgovernance.co.uk
 * https://aws.amazon.com/training
-### Other
-* https://www.scrum.org
+## Other
+### Scrum
+https://www.s* crum.org
