@@ -13,4 +13,4 @@
 * https://aws.amazon.com/training
 ## Other
 ### Scrum
-https://www.s* crum.org
+* https://www.scrum.org
